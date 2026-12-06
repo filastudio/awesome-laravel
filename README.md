@@ -606,6 +606,7 @@ Build content-driven websites with Laravel. Laravel's flexibility makes it an ex
 *   [Asgard CMS](https://asgardcms.com/) — A modular, multilingual CMS built on top of Laravel. Asgard CMS uses a module-based architecture that makes it easy to extend and customize.
 *   [Microweber](https://microweber.com/) — A drag-and-drop website builder and CMS built with Laravel. Microweber provides a visual editing experience similar to Wix or Squarespace.
 *   [TypiCMS](https://github.com/typicms/base) — A multilingual CMS built with Laravel. TypiCMS is designed for building multilingual websites with complex content structures.
+*   [Cachecool](https://cache.cool/) — An opinionated website builder for small-business sites: pick a finished HTML template, edit the text, images and links, and publish to a subdomain or your own domain. Laravel 13, MIT licensed and self-hostable.
 
 [🔝 Back to top](#contents)
 
