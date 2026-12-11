@@ -519,6 +519,7 @@ Never stop learning. The Laravel community produces an incredible volume of high
 *   [Cloudways Laravel Blog](https://www.cloudways.com/blog/laravel/) — Tutorials and guides focused on deploying, optimizing, and securing Laravel applications.
 *   [Tuts+](https://code.tutsplus.com/categories/laravel) — Professional tutorials on Laravel from the Envato Tuts+ platform.
 *   [Pusher Laravel Tutorials](https://pusher.com/tutorials/laravel) — Tutorials on building real-time features with Laravel and Pusher.
+*   [TrustCaptcha CAPTCHA verification in Laravel](https://docs.trustcomponent.com/captcha/frameworks/laravel/) — Shows how to validate a form's CAPTCHA token on the server before accepting the submission.
 
 [🔝 Back to top](#contents)
 
